@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { UploadCloud, FileSpreadsheet, Sparkles, ShieldCheck, Download, RefreshCw, CheckCircle2, AlertTriangle, Trash2 } from 'lucide-react';
 
-const API = 'http://127.0.0.1:8000';
+const API = 'https://csv-compass-smart-data-doctor.onrender.com';
 function TablePreview({ rows }) {
   if (!rows?.length) return <div className="empty">No preview available.</div>;
   const cols = Object.keys(rows[0]);
